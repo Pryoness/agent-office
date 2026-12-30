@@ -2,9 +2,9 @@
 
 An animated workspace for following projects, discussing ideas and reviewing changes.
 
-## Edition 1
+## Edition 2
 
-Interactive office · Assistant chat · Goal planner · Activity overview · Change review · Test workshop · Release history · Review recovery · Coding companion
+Activity overview
 
 ## Features
 
