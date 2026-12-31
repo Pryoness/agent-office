@@ -1,5 +1,12 @@
 # Editions
 
+## Agent Office · Edition 4
+
+Updated features
+
+- **Interactive office** — Shows activity through animated characters that open into more detailed views.
+- **Activity overview** — Brings performance changes and recent problems together for easier comparison.
+
 ## Agent Office · Edition 3
 
 Updated features
