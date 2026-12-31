@@ -2,9 +2,9 @@
 
 An animated workspace for following projects, discussing ideas and reviewing changes.
 
-## Edition 4
+## Edition 5
 
-Interactive office · Activity overview
+Interactive office
 
 ## Features
 

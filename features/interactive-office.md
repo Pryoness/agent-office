@@ -2,4 +2,4 @@
 
 Shows activity through animated characters that open into more detailed views.
 
-Last updated in edition 4.
+Last updated in edition 5.
