@@ -2,4 +2,4 @@
 
 Brings performance changes and recent problems together for easier comparison.
 
-Last updated in edition 4.
+Last updated in edition 6.
