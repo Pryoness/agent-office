@@ -1,5 +1,11 @@
 # Editions
 
+## Agent Office · Edition 9
+
+Updated features
+
+- **Goal planner** — Tracks progress toward a goal and turns reviewed ideas into focused requests.
+
 ## Agent Office · Edition 8
 
 Updated features

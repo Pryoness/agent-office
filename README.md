@@ -2,9 +2,9 @@
 
 An animated workspace for following projects, discussing ideas and reviewing changes.
 
-## Edition 8
+## Edition 9
 
-Interactive office
+Goal planner
 
 ## Features
 
