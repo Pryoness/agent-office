@@ -1,5 +1,11 @@
 # Editions
 
+## Agent Office · Edition 15
+
+Updated features
+
+- **Activity overview** — Brings performance changes and recent problems together for easier comparison.
+
 ## Agent Office · Edition 14
 
 Updated features
