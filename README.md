@@ -2,9 +2,9 @@
 
 An animated workspace for following projects, discussing ideas and reviewing changes.
 
-## Edition 13
+## Edition 14
 
-Release history
+Activity overview
 
 ## Features
 
