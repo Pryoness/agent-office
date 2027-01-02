@@ -1,5 +1,11 @@
 # Editions
 
+## Agent Office · Edition 16
+
+Updated features
+
+- **Interactive office** — Shows activity through animated characters that open into more detailed views.
+
 ## Agent Office · Edition 15
 
 Updated features
