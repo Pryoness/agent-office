@@ -2,9 +2,9 @@
 
 An animated workspace for following projects, discussing ideas and reviewing changes.
 
-## Edition 16
+## Edition 17
 
-Interactive office
+Release history
 
 ## Features
 

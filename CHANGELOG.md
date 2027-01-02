@@ -1,5 +1,11 @@
 # Editions
 
+## Agent Office · Edition 17
+
+Updated features
+
+- **Release history** — Keeps a way back to an earlier version when a new release runs into trouble.
+
 ## Agent Office · Edition 16
 
 Updated features
